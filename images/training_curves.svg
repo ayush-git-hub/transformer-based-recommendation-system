@@ -1,0 +1,29 @@
+<svg width="680" height="520" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Training loss and mean absolute error across steps</title>
+<desc>Two line charts. Loss drops from about 12.7 at step 1 to about 1.53 by the end of epoch 1, restarts near 1.24 at the start of epoch 2, and declines to about 1.04. Mean absolute error follows the same pattern, from 3.25 down to about 0.82.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;}</style>
+<rect x="0" y="0" width="680" height="520" fill="#ffffff"/>
+
+<text x="60" y="24" font-size="14" font-weight="500" fill="#2C2C2A">Training loss (MSE)</text>
+<line x1="60" y1="220" x2="620" y2="220" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="60" y1="40" x2="60" y2="220" stroke="#c3c2b7" stroke-width="1"/>
+<text x="52" y="47" text-anchor="end" font-size="11" fill="#898781">12.7</text>
+<text x="52" y="223" text-anchor="end" font-size="11" fill="#898781">1.0</text>
+<line x1="449.5" y1="40" x2="449.5" y2="220" stroke="#c3c2b7" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="454" y="52" font-size="11" fill="#898781">epoch 2</text>
+<polyline points="60.0,44.4 71.9,153.0 84.1,170.2 96.3,178.5 108.5,182.0 120.7,184.9 132.9,187.1 145.0,188.7 157.2,190.0 169.4,191.1 181.6,192.0 193.8,192.7 206.0,193.4 218.2,194.0 230.3,194.5 242.5,194.9 254.7,195.3 266.9,195.7 279.1,196.0 291.3,196.3 303.4,196.6 315.6,196.9 327.8,197.1 340.0,197.3 352.2,197.6 364.4,197.8 376.6,197.9 388.7,198.1 400.9,198.3 413.1,198.5 425.3,198.6 437.5,198.7 449.4,198.9" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="449.7,202.8 461.6,205.2 473.8,205.3 486.0,205.3 498.2,205.3 510.3,205.4 522.5,205.4 534.7,205.4 546.9,205.5 559.1,205.5 571.3,205.5 583.4,205.6 595.6,205.6 607.8,205.6 620.0,205.6" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+
+<text x="60" y="284" font-size="14" font-weight="500" fill="#2C2C2A">Mean absolute error</text>
+<line x1="60" y1="480" x2="620" y2="480" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="60" y1="300" x2="60" y2="480" stroke="#c3c2b7" stroke-width="1"/>
+<text x="52" y="307" text-anchor="end" font-size="11" fill="#898781">3.25</text>
+<text x="52" y="483" text-anchor="end" font-size="11" fill="#898781">0.82</text>
+<line x1="449.5" y1="300" x2="449.5" y2="480" stroke="#c3c2b7" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="454" y="312" font-size="11" fill="#898781">epoch 2</text>
+<polyline points="60.0,302.9 71.9,382.2 84.1,398.3 96.3,406.2 108.5,409.7 120.7,412.6 132.9,414.7 145.0,416.4 157.2,417.7 169.4,418.8 181.6,419.7 193.8,420.5 206.0,421.2 218.2,421.8 230.3,422.3 242.5,422.8 254.7,423.3 266.9,423.6 279.1,424.0 291.3,424.3 303.4,424.7 315.6,424.9 327.8,425.2 340.0,425.5 352.2,425.7 364.4,425.9 376.6,426.2 388.7,426.4 400.9,426.5 413.1,426.7 425.3,426.9 437.5,427.1 449.4,427.2" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="449.7,432.7 461.6,434.9 473.8,435.0 486.0,435.0 498.2,435.0 510.3,435.1 522.5,435.2 534.7,435.2 546.9,435.3 559.1,435.3 571.3,435.4 583.4,435.4 595.6,435.5 607.8,435.5 620.0,435.5" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+
+<text x="60" y="505" font-size="11" fill="#898781">step 1</text>
+<text x="600" y="505" text-anchor="end" font-size="11" fill="#898781">step 2299</text>
+</svg>
